@@ -1,0 +1,12 @@
+[general]
+name=GeoR Mission Planner
+qgisMinimumVersion=3.0
+description=Plan UAV missions and export to ArduPilot/Litchi
+version=0.1
+author=OpenCode
+email=yourname@example.com
+about=A plugin to plan UAV missions visually.
+tracker=https://github.com/yourname/uavmissionplanner/issues
+repository=https://github.com/yourname/uavmissionplanner
+icon=icon.svg
+experimental=True

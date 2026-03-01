@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<Drones>
+<Drone>
+    <name>DJI Mini 2</name>
+    <flen>4.49</flen>
+    <imgh>3000</imgh>
+    <imgw>4000</imgw>
+    <senh>4.55</senh>
+    <senw>6.17</senw>
+    <battery_capacity_mah>2250</battery_capacity_mah>
+    <flight_time_min>31</flight_time_min>
+</Drone>
+  <Drone>
+    <name>DJI Mavic 3</name>
+    <flen>12.29</flen>
+    <imgh>3956</imgh>
+    <imgw>5280</imgw>
+    <senh>13.0</senh>
+    <senw>17.3</senw>
+    <battery_capacity_mah>5000</battery_capacity_mah>
+    <flight_time_min>46</flight_time_min>
+  </Drone>
+  <Drone>
+    <name>DJI Phantom 4 Pro / Mavic 2 Pro</name>
+    <flen>8.8</flen>
+    <imgh>3648</imgh>
+    <imgw>5472</imgw>
+    <senh>8.8</senh>
+    <senw>13.2</senw>
+    <battery_capacity_mah>5870</battery_capacity_mah>
+    <flight_time_min>30</flight_time_min>
+  </Drone>
+  <Drone>
+    <name>DJI Mini 3 Pro</name>
+    <flen>6.72</flen>
+    <imgh>3024</imgh>
+    <imgw>4032</imgw>
+    <senh>7.38</senh>
+    <senw>9.84</senw>
+    <battery_capacity_mah>3850</battery_capacity_mah>
+    <flight_time_min>47</flight_time_min>
+  </Drone>
+  <Drone>
+    <name>DJI Air 2S</name>
+    <flen>8.8</flen>
+    <imgh>3078</imgh>
+    <imgw>5472</imgw>
+    <senh>8.8</senh>
+    <senw>13.2</senw>
+    <battery_capacity_mah>3500</battery_capacity_mah>
+    <flight_time_min>31</flight_time_min>
+  </Drone>
+  <Drone>
+    <name>DJI Matrice 300 RTK</name>
+    <flen>8.8</flen>
+    <imgh>3648</imgh>
+    <imgw>5472</imgw>
+    <senh>8.8</senh>
+    <senw>13.2</senw>
+    <battery_capacity_mah>5565</battery_capacity_mah>
+    <flight_time_min>55</flight_time_min>
+  </Drone>
+  <Drone>
+    <name>Custom</name>
+    <flen></flen>
+    <imgh></imgh>
+    <imgw></imgw>
+    <senh></senh>
+    <senw></senw>
+    <battery_capacity_mah></battery_capacity_mah>
+    <flight_time_min></flight_time_min>
+  </Drone>
+</Drones>
