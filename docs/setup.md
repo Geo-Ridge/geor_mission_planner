@@ -6,7 +6,7 @@ title: "Setup Guide"
 
 # Setup / Installation
 
-This document explains how to install and enable the QGIS UAV Mission Planner plugin.
+This document explains how to install and enable the QGIS GeoR Mission Planner plugin.
 
 ## Requirements
 
@@ -21,7 +21,7 @@ This document explains how to install and enable the QGIS UAV Mission Planner pl
 ### A. Install via QGIS Plugin Manager (recommended)
 
 1. **Download the plugin code**  
-   Clone or download the `qgis-UAVMissionPlanner` repository as a `.zip` or via `git clone`.
+   Clone or download the `geor_mission_planner` repository as a `.zip` or via `git clone`.
 
 2. **Open QGIS**  
    Launch QGIS and go to **Plugins → Manage and Install Plugins…**
@@ -32,7 +32,7 @@ This document explains how to install and enable the QGIS UAV Mission Planner pl
    - Click **Install Plugin**.
 
 4. **Enable the Plugin**  
-   Once installed, find **UAV Mission Planner** in the list of installed plugins and enable it.
+   Once installed, find **GeoR Mission Planner** in the list of installed plugins and enable it.
 
 ### B. Manual Installation (alternative)
 

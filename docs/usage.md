@@ -3,15 +3,15 @@ title: "Usage Guide"
 ---
 
 
-# Usage Guide – UAV Mission Planner Plugin
+# Usage Guide – GeoR Mission Planner Plugin
 
-The **UAV Mission Planner** plugin adds tools to QGIS for planning autonomous drone missions.
+The **GeoR Mission Planner** plugin adds tools to QGIS for planning autonomous drone missions.
 
 > This assumes the plugin is installed and enabled. See `SETUP.md`.
 
 ## Opening the Plugin
 
-1. In QGIS, go to the menu: **Plugins → UAV Mission Planner** (or similar docking panel).
+1. In QGIS, go to the menu: **Plugins → GeoR Mission Planner** (or similar docking panel).
 2. The plugin will appear as a dockable panel or toolbar within the QGIS interface.
 
 ## Core Workflow
@@ -49,7 +49,7 @@ The **UAV Mission Planner** plugin adds tools to QGIS for planning autonomous dr
 
 1. Load a **digital elevation model (DEM)** or orthophoto as a base map.
 2. Draw a polygon over the area you want to map.
-3. Open the **UAV Mission Planner UI**.
+3. Open the **GeoR Mission Planner UI**.
 4. Choose your UAV type and camera.
 5. Generate flight paths with desired overlap.
 6. Export to a mission file for upload to your drone’s controller.

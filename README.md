@@ -1,13 +1,13 @@
-# UAV Mission Planner - Refactored
+# GeoR Mission Planner
 
 A clean, modular QGIS plugin for planning UAV/drone missions with support for ArduPilot and Litchi export formats.
 
 ## Architecture Overview
 
-This refactored version follows **Separation of Concerns** and **Single Responsibility Principle** [^14^], organizing code into logical modules:
+This version follows **Separation of Concerns** and **Single Responsibility Principle** [^14^], organizing code into logical modules:
 
 ```
-uav_mission_planner/
+geor_mission_planner/
 ├── core/                    # Domain models and business logic
 │   ├── enums.py            # Enumeration types (AltitudeMode, MissionType)
 │   ├── drone_specs.py      # Drone/Camera specifications
@@ -31,8 +31,8 @@ uav_mission_planner/
 ├── drones.xml             # Drone specifications database
 ├── icon.svg               # Plugin icon
 ├── metadata.txt           # QGIS plugin metadata
-├── uav_mission_planner_plugin.py  # Main plugin entry
-└── __init__.py            # Package initializer
+├── geor_mission_planner_plugin.py  # Main plugin entry
+├── __init__.py            # Package initializer
 ```
 
 ## Key Improvements
@@ -104,7 +104,7 @@ def calculate_footprint(self, altitude_m: float) -> Tuple[float, float]:
 ## Usage
 
 ### Installation
-1. Copy the `uav_mission_planner` folder to your QGIS plugins directory
+1. Copy the `geor_mission_planner` folder to your QGIS plugins directory
 2. Restart QGIS
 3. Enable plugin in Plugins > Manage and Install Plugins
 
@@ -163,10 +163,10 @@ waypoints = SurveyMath.generate_grid(
 The modular structure enables easier testing:
 ```python
 # Test core logic without QGIS
-from uav_mission_planner.core import Mission, DroneSpecs
+from geor_mission_planner.core import Mission, DroneSpecs
 
 # Test exporters independently
-from uav_mission_planner.exporters import LitchiExporter
+from geor_mission_planner.exporters import LitchiExporter
 ```
 
 ## Migration Guide

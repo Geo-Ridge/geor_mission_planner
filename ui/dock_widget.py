@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Main dock widget orchestrating the UAV Mission Planner UI."""
+"""Main dock widget orchestrating the GeoR Mission Planner UI."""
 
 import os
 import json
@@ -30,7 +30,7 @@ from .area_tab import AreaTabWidget
 from .waypoints_tab import WaypointsTabWidget
 
 
-class UAVMissionPlannerDockWidget(QDockWidget):
+class MissionPlannerDockWidget(QDockWidget):
     """Main dock widget for UAV mission planning."""
 
     def __init__(self, iface, parent=None):
@@ -42,7 +42,7 @@ class UAVMissionPlannerDockWidget(QDockWidget):
         self.home_location: Optional[Tuple[float, float, float]] = None
         self.roi_location: Optional[Tuple[float, float, float]] = None
 
-        self.setWindowTitle("UAV Mission Planner")
+        self.setWindowTitle("GeoR Mission Planner")
         self.setMinimumWidth(350)
 
         self._init_rubberbands()
